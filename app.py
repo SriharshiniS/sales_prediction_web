@@ -1,6 +1,11 @@
 from flask import Flask, render_template, request
 import joblib
 import pandas as pd
+import logging
+
+logging.basicConfig(level=logging.INFO)
+
+logging.info("Prediction requested")
 
 app = Flask(__name__)
 
